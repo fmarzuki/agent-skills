@@ -171,7 +171,7 @@ langsung `--force`. Hapus branch `agent/*` hanya kalau pengguna setuju.
 
 ## Menampilkan ke pengguna
 
-Hanya kalau diminta (lihat skill `herdr-app`):
+Hanya kalau diminta (lihat skill `herdr`):
 
 ```sh
 herdr-app do space.new --name app-worker --machine worker --folder /home/dev/projects/app

@@ -1,6 +1,6 @@
 ---
 name: hc
-description: "Run and orchestrate programs and coding agents in persistent herdr-core terminals with the `hc` CLI: start background terminals or agents, read their output, send text or keys, wait for them, delegate tasks to other agents. Use when the user mentions hc, herdr-core, or asks to run something in a background terminal or hand a task to another agent in Herdr, and $HC_TERMINAL_ID is set. Window layout (splits, tabs, focus) belongs to the herdr-app skill."
+description: "Run and orchestrate programs and coding agents in persistent herdr-core terminals with the `hc` CLI: start background terminals or agents, read their output, send text or keys, wait for them, delegate tasks to other agents. Use when the user mentions hc, herdr-core, or asks to run something in a background terminal or hand a task to another agent in Herdr, and $HC_TERMINAL_ID is set. Window layout (splits, tabs, focus) belongs to the herdr skill."
 ---
 
 # hc: persistent terminals and agents (herdr-core)
