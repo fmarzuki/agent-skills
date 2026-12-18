@@ -8,7 +8,7 @@ skill dengan instruksi di `SKILL.md`.
 | Skill | Kegunaan |
 |---|---|
 | [hc](hc/SKILL.md) | Menjalankan dan mengatur program atau agent di terminal herdr-core lewat CLI `hc` |
-| [herdr-app](herdr-app/SKILL.md) | Mengatur space, tab, dan pane di aplikasi desktop Herdr |
+| [herdr](herdr/SKILL.md) | Mengatur Herdr: space, tab, dan pane di herdr-app beserta terminal `hc` (Herdr 2), juga Herdr v1 lewat CLI `herdr` |
 | [herdr-multi-device](herdr-multi-device/SKILL.md) | Mendelegasikan tugas development ke agent di mesin lain lewat Herdr, lalu memantau, me-review, dan mengambil hasilnya |
 
 ## Pemasangan
@@ -19,7 +19,7 @@ Clone repo ini, lalu buat symlink skill yang diinginkan ke folder skill Claude C
 git clone https://github.com/fmarzuki/agent-skills.git
 cd agent-skills
 mkdir -p ~/.claude/skills
-for skill in hc herdr-app herdr-multi-device; do
+for skill in hc herdr herdr-multi-device; do
   ln -s "$PWD/$skill" ~/.claude/skills/
 done
 ```
